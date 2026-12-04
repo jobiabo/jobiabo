@@ -35,8 +35,8 @@ Currently developing my skills through the **TalentNation Learn2Earn Program** a
 
 ### Connect With Me
 
-- LinkedIn: [My LinkedIn](https://https://www.linkedin.com/in/joel-obiabo-ab8b6a3a5/)
-- Portfolio: [My Portfolio](https://jobiabo.github.io/)
-- X: [My X Profile](https://x.com/Obiabojoel)
+- LinkedIn: [Joel Obiabo](https://https://www.linkedin.com/in/joel-obiabo-ab8b6a3a5/)
+- Portfolio: [Joel Obiabo](https://jobiabo.github.io/)
+- X: [Obiabojoel](https://x.com/Obiabojoel)
 
 I'm interested in backend engineering, software architecture, building useful products and collaborating on meaningful software projects.
