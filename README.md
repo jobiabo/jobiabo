@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Joel Obiabo</h1>
 <h2 align="center">Backend Software/AI Engineer | Go & Python Developer</h2>
-<h3 align="center">I'm a softwareAI engineer focused on building reliable, scalable, and maintainable backend systems.</h3>
+<h3 align="center">I'm a software/ai engineer focused on building reliable, scalable, and maintainable backend systems.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=jobiabo&label=Profile%20views&color=0e75b6&style=flat" alt="jobiabo" /> </p>
 
