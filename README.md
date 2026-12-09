@@ -7,7 +7,7 @@
 
 <p align="left"> <a href="https://twitter.com/obiabojoel" target="blank"><img src="https://img.shields.io/twitter/follow/obiabojoel?logo=twitter&style=for-the-badge" alt="obiabojoel" /></a> </p>
 
-- 🔭 I’m currently working on [PDL(Personal Digital Library](https://github.com/jobiabo/personal-digital-library.git)
+- 🔭 I’m currently working on [PDL(Personal Digital Library)](https://github.com/jobiabo/personal-digital-library.git)
 
 - 🌱 I’m currently learning **Python(Django, Flask), Go**
 
