@@ -10,8 +10,6 @@
 
 - 🔭 I’m currently working on [PDL(Personal Digital Library)](https://github.com/jobiabo/personal-digital-library.git)
 
-- 🌱 I’m currently learning **Python(Django, Flask), Go**
-
 - 👨‍💻 All of my projects are available at [jobiabo.github.io](jobiabo.github.io)
 
 - 📝 I regularly write articles on [https://www.linkedin.com/in/joel-obiabo-ab8b6a3a5/](https://www.linkedin.com/in/joel-obiabo-ab8b6a3a5/)
